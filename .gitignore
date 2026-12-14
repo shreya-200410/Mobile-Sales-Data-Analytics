@@ -17,5 +17,6 @@ venv/
 # Power BI temporary/backup files
 *.pbit
 
-# Editor
-.vscode/dataset/Day - 30 - Mobile Sales Data.xlsx
+
+# Ignore original raw dataset
+/dataset/Day - 30 - Mobile Sales Data.xlsx
