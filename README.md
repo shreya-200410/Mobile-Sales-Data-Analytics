@@ -30,7 +30,6 @@ visualization.
 - notebooks/: Jupyter Notebook analysis
 - visualizations/: Generated charts
 - powerbi/: Power BI dashboard
-- screenshots/: Assignment screenshots
 - report/: Final project report
 
 ## Tasks Completed
